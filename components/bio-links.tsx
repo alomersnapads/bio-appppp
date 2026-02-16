@@ -209,10 +209,7 @@ export function BioLinks() {
           <div className="absolute -inset-1 bg-gradient-to-tr from-blue-600 to-cyan-400 rounded-full blur opacity-40 group-hover:opacity-60 transition duration-500"></div>
           <div className="relative w-28 h-28 bg-white rounded-full p-1 shadow-2xl">
             <div className="w-full h-full bg-slate-50 rounded-full flex items-center justify-center overflow-hidden border border-slate-100">
-              <ShieldCheck
-                className="w-12 h-12 text-blue-600"
-                strokeWidth={1.5}
-              />
+           <img src="/lo0.png" alt="logo"/>
             </div>
             {/* Verified Badge */}
             <div className="absolute bottom-1 right-1 bg-blue-500 text-white p-1.5 rounded-full border-[3px] border-white shadow-sm">
